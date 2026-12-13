@@ -8,16 +8,13 @@
 
 - really fond of computers, tech, gaming and stock market
 
----
-
-### 🛠️ Tech Stack
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=c,cpp,js,html,css,git,linux" />
+  <img src="https://skillicons.dev/icons?i=c,cpp,arch,git,linux,ts,js,neovim" />
 </p>
 
 ---
 
-### 📫 Connect With Me
+### Connect With Me
 
 <p>
 <a href="https://www.linkedin.com/in/abhyuday-yadav/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white"/></a>
@@ -25,4 +22,4 @@
 
 ---
 
-⭐ **Thanks for visiting!**  
+**Thanks for visiting!**  
