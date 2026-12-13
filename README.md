@@ -1,22 +1,18 @@
-<h1 align="center">Hi, I'm Abhyuday </h1>
+# Abhyuday
 
-<p align="center">
-  <b>Student • Developer • Stock Market Enthusiast</b>
-</p>
+I'm a student who likes figuring out how computers work. Most of my time goes to C, C++ and a Neovim setup I keep tweaking, on Arch (btw).
 
----
+Outside of code, I game and follow the stock market.
 
-- really fond of computers, tech, gaming and stock market
+## Stack
 
+<img src="https://skillicons.dev/icons?i=c,cpp,ts,js,git,linux,arch,neovim" />
 
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=c,cpp,arch,git,linux,ts,js,neovim" />
-</p>
+## Right now
 
-<p>
-<a href="https://www.linkedin.com/in/abhyuday-yadav/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white"/></a>
-</p>
+- Building: *(nothing at the moment)*
+- Learning: *(improving what i know already and DSA)*
 
----
+## Find me
 
-**Thanks for visiting!**  
+[LinkedIn](https://www.linkedin.com/in/abhyuday-yadav/)
