@@ -6,11 +6,7 @@
 
 ---
 
-### 🚀 About Me
-- 👨‍💻 Learning **C, C++, JavaScript, HTML/CSS**
-- 📚 Doing **CS50** and building real projects  
-- 📈 Interested in **stock markets & algo trading**  
-- 🎮 Love **gaming, coding & exploring tech**
+- really fond of computers, tech, gaming and stock market
 
 ---
 
